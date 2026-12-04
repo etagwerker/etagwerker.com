@@ -1,0 +1,88 @@
+Page indexing
+
+Discovered - currently not indexed
+Last update: 2/16/26
+info
+Discovered - currently not indexed
+These pages aren't indexed or served on Google
+First detected: 2/14/26
+Done fixing?
+Affected pages
+30
+11/20/25
+12/1/25
+12/12/25
+12/24/25
+1/4/26
+1/15/26
+1/27/26
+2/7/26
+45
+30
+15
+0
+Examples
+
+URL	Last crawled
+https://etagwerker.com/10-steps-to-evaluate-a-rails-project-591292702414.html
+N/A
+https://etagwerker.com/5-rules-to-build-a-software-mvp-a3bc1cf79e15.html
+N/A
+https://etagwerker.com/a-few-notes-on-hiring-d32090512c1.html
+N/A
+https://etagwerker.com/a-new-perspective-db9959be239e.html
+N/A
+https://etagwerker.com/addicted-to-podcasts-2c72c12e9d93.html
+N/A
+https://etagwerker.com/editable-standard-operating-procedures-74a7311d1ec3.html
+N/A
+https://etagwerker.com/entrepreneurial-spirit-7b9bce7d0644.html
+N/A
+https://etagwerker.com/evaluating-advice-34ba151e5325.html
+N/A
+https://etagwerker.com/experimentos-en-vez-de-startups-53d3efd41d0d.html
+N/A
+https://etagwerker.com/focus-62c053be04c8.html
+N/A
+https://etagwerker.com/googleb4dca84d75411829.html
+N/A
+https://etagwerker.com/hire-passionate-people-31ef4d0f21aa.html
+N/A
+https://etagwerker.com/i-dont-know-yet-a89a51c4469a.html
+N/A
+https://etagwerker.com/if-youre-not-comfortable-fc0b2ed0b3d7.html
+N/A
+https://etagwerker.com/inbox-zero-6d22789ad20e.html
+N/A
+https://etagwerker.com/on-perfectionism-c11b69ac1217.html
+N/A
+https://etagwerker.com/our-hiring-process-at-ombu-labs-2f92bef6afc7.html
+N/A
+https://etagwerker.com/page10/index.html
+N/A
+https://etagwerker.com/page11/index.html
+N/A
+https://etagwerker.com/page7/index.html
+N/A
+https://etagwerker.com/postponing-a-decision-2911934f2b92.html
+N/A
+https://etagwerker.com/streaks-61adb45f36c1.html
+N/A
+https://etagwerker.com/streaks-part-2-a0db91352fe8.html
+N/A
+https://etagwerker.com/taxis-disrupted-824a69297d42.html
+N/A
+https://etagwerker.com/the-10-000-hours-rule-9857d1028c95.html
+N/A
+https://etagwerker.com/the-best-productivity-tools-54db6a653e0e.html
+N/A
+https://etagwerker.com/the-impostor-syndrome-82781277ac35.html
+N/A
+https://etagwerker.com/the-night-shift-f58c96ba9587.html
+N/A
+https://etagwerker.com/the-work-breakdown-structure-10a0e27f3003.html
+N/A
+https://etagwerker.com/you-are-not-entitled-to-anything-cabea36046c5.html
+N/A
+Rows per page:
+1-30 of 30
