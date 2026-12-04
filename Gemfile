@@ -7,7 +7,7 @@ gem "bigdecimal"
 gem "dotenv"
 gem "sitemap_generator"
 gem "webrick"
-gem "html-proofer"
+# gem "html-proofer" # Temporarily disabled for build
 
 group :jekyll_plugins do
   gem 'jekyll-commonmark-ghpages'

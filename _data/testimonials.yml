@@ -1,0 +1,24 @@
+# Testimonials from event organizers and attendees
+# PLACEHOLDER: Ernesto needs to collect real testimonials from:
+# - Conference organizers
+# - Event attendees
+# - Podcast hosts
+# - Workshop participants
+
+- quote: "[Placeholder] Ernesto's talk was incredibly insightful and immediately actionable. Our attendees loved his practical approach to tackling technical debt."
+  author: "[Event Organizer Name]"
+  title: "[Conference Name] Organizer"
+  event: "[Conference Name Year]"
+  placeholder: true
+
+- quote: "[Placeholder] The workshop was hands-on and practical. I walked away with a clear roadmap for upgrading our Rails application."
+  author: "[Workshop Attendee Name]"
+  title: "[Job Title] at [Company]"
+  event: "[Workshop Name Year]"
+  placeholder: true
+
+- quote: "[Placeholder] Ernesto brought a unique perspective to our podcast. His deep expertise in code quality and technical debt resonated with our audience."
+  author: "[Podcast Host Name]"
+  title: "Host, [Podcast Name]"
+  event: null
+  placeholder: true

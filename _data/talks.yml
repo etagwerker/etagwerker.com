@@ -1,0 +1,129 @@
+# Conference Talks and Presentations
+# Sorted by date (newest first)
+
+- title: "Teaching Claude Code to Upgrade Rails"
+  event: "Blue Ridge Ruby"
+  date: "2026-05-01"
+  year: 2026
+  location: "Asheville, NC"
+  type: talk
+  description: "An opinionated approach to using AI assistants for automating Ruby on Rails upgrades, featuring a live demo of custom skills for dual booting and deprecation handling."
+  video_url: null
+  slides_url: null
+  featured: true
+
+- title: "Stuck in the Tar Pit"
+  event: "Sin City Ruby"
+  date: "2024-03-21"
+  year: 2024
+  location: "Las Vegas, NV"
+  type: talk
+  description: "Nobody wants to inherit a project that reeks but here we are: Stuck in the tar pit. How can we get out? Could we have avoided it in the first place? This version includes new resources, including a paper from Google called 'Defining, Measuring, and Managing Technical Debt'."
+  video_url: null
+  slides_url: null
+  featured: false
+
+- title: "Here Be Dragons: The Hidden Gems of Tech Debt"
+  event: "RubyConf Mini"
+  date: "2022-11-15"
+  year: 2022
+  location: "Providence, RI"
+  type: talk
+  description: "How do you find the most unmaintainable code in your codebase? What will you prioritize in your next technical debt spike, and why? Learn how to use RubyCritic, SimpleCov, Flog, Reek, and Skunk to slay dragons in your next refactoring adventure."
+  video_url: "https://www.youtube.com/watch?v=TcmbYece0Q0"
+  video_id: "TcmbYece0Q0"
+  slides_url: null
+  featured: true
+
+- title: "Escaping The Tar Pit"
+  event: "RubyConf AU"
+  date: "2020-02-20"
+  year: 2020
+  location: "Melbourne, Australia"
+  type: talk
+  description: "Learn how to use a few great Ruby gems that will guide you out of technical debt. Introduces the StinkScore metric, which combines code smells, complexity, and code coverage to help you identify the most problematic areas of your codebase."
+  video_url: "https://www.youtube.com/watch?v=ORb2UQ0_8zg"
+  video_id: "ORb2UQ0_8zg"
+  slides_url: null
+  featured: true
+
+- title: "Escaping The Tar Pit"
+  event: "RubyConf"
+  date: "2019-11-18"
+  year: 2019
+  location: "Nashville, TN"
+  type: talk
+  description: "Version 2.1 of the talk presented at SolidusConf. The StinkScore formula changed to more accurately represent improvements to your code base using Skunk."
+  video_url: "https://www.youtube.com/watch?v=ZyU6K6eR-_A"
+  video_id: "ZyU6K6eR-_A"
+  slides_url: null
+  featured: false
+
+- title: "Escaping The Tar Pit"
+  event: "SolidusConf"
+  date: "2019-09-27"
+  year: 2019
+  location: "Salt Lake City, UT"
+  type: talk
+  description: "First introduction of Skunk, a new library to judge maintainability based on code quality and code coverage."
+  video_url: "https://www.youtube.com/watch?v=am-oVaAkDNw"
+  video_id: "am-oVaAkDNw"
+  slides_url: null
+  featured: false
+
+- title: "Upgrade Rails 101: The Roadmap to Smooth Upgrades"
+  event: "Southeast Ruby"
+  date: "2019-08-01"
+  year: 2019
+  location: "Nashville, TN"
+  type: workshop
+  description: "Version 2.1 of the workshop conducted at RailsConf. Uses Docker to make setup easier, decreasing setup issues to 0%."
+  video_url: null
+  slides_url: null
+  featured: false
+
+- title: "Upgrade Rails 101: The Roadmap to Smooth Upgrades"
+  event: "RailsConf"
+  date: "2019-04-30"
+  year: 2019
+  location: "Minneapolis, MN"
+  type: workshop
+  description: "A workshop presenting simple steps to upgrade your Rails application. Companion page at fastruby.io/upgrade."
+  video_url: null
+  slides_url: null
+  featured: false
+
+- title: "Open Source: When Nights & Weekends Are Not Enough"
+  event: "Southeast Ruby"
+  date: "2017-10-05"
+  year: 2017
+  location: "Nashville, TN"
+  type: talk
+  description: "Experience as an open source contributor and maintainer after becoming a father. Great ways to bake in open source contributions in your day-to-day."
+  video_url: "https://www.youtube.com/watch?v=MOJoF7sPVdM"
+  video_id: "MOJoF7sPVdM"
+  slides_url: null
+  featured: false
+
+- title: "Don't Feed The Zombies!"
+  event: "RubyConf Uruguay"
+  date: "2013-03-22"
+  year: 2013
+  location: "Montevideo, Uruguay"
+  type: talk
+  description: "Good ways to inherit and maintain 'zombie projects'. How to improve the status quo when you inherit a legacy project and gradually pay off tech debt."
+  video_url: "https://www.youtube.com/watch?v=2FWSs9RJBa0"
+  video_id: "2FWSs9RJBa0"
+  slides_url: null
+  featured: false
+
+- title: "The Lean Startup Hacker"
+  event: "RubyConf Argentina"
+  date: "2012-10-19"
+  year: 2012
+  location: "Buenos Aires, Argentina"
+  type: talk
+  description: "Concepts about Lean Startup as applied in the first startup: Ombu Shop. Presented in Spanish."
+  video_url: null
+  slides_url: null
+  featured: false

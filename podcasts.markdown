@@ -1,67 +1,118 @@
 ---
-layout: page
-title: Podcasts
+layout: speaker-page
+title: Podcast Appearances
 permalink: /podcasts/
+description: "Podcast and interview appearances by Ernesto Tagwerker on software engineering, entrepreneurship, AI, and open source."
 ---
 
-I've had the pleasure to be a guest in a few podcasts, to talk about software engineering, entrepreneurship, AI, and open source.
+<section class="page-header">
+  <div class="container">
+    <h1>Podcast Appearances</h1>
+    <p class="lead">I've been a guest on podcasts covering software engineering, entrepreneurship, AI, and open source. Here's a collection of my appearances.</p>
+  </div>
+</section>
 
-## Tech Talks Daily (Episode #3477)
+<section class="podcasts-list">
+  <div class="container">
+    {% assign podcasts_by_year = site.data.podcasts | group_by: "year" | sort: "name" | reverse %}
+    {% for year_group in podcasts_by_year %}
+    <div class="year-section">
+      <h2 class="year-heading">{{ year_group.name }}</h2>
+      <div class="year-podcasts">
+        {% for podcast in year_group.items %}
+        <article class="podcast-item">
+          <h3><a href="{{ podcast.url }}" target="_blank" rel="noopener">{{ podcast.title }}</a></h3>
+          <p class="podcast-meta">
+            <strong>{{ podcast.show }}</strong>
+            {% if podcast.episode %} • Episode {{ podcast.episode }}{% endif %}
+            {% if podcast.date %} • {{ podcast.date | date: "%B %Y" }}{% endif %}
+          </p>
+          <p class="podcast-description">{{ podcast.description }}</p>
+          <a href="{{ podcast.url }}" target="_blank" rel="noopener" class="podcast-link">Listen to Episode →</a>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
 
-In this episode I discussed how technical debt affects software teams and why it should be treated as an ongoing health issue. We explored how AI is reshaping approaches to code remediation and developer experience, including the use of AI agents to automate Rails upgrades: [Tech Talks Daily](https://techtalksnetwork.com/podcast/tech-talks-daily/episode/3477-the-intersection-of-ai-dx-and-technical-debt)
+<section class="podcast-cta">
+  <div class="container">
+    <h2>Invite Me on Your Podcast</h2>
+    <p>I enjoy discussing technical debt, code quality, Rails upgrades, AI-assisted development, open source, and entrepreneurship.</p>
+    <a href="/#contact" class="btn btn-primary">Get in Touch</a>
+  </div>
+</section>
 
-## IndieRails (Episode #69)
-
-I returned to IndieRails to discuss how AI is reshaping software development, leveraging language models for Rails upgrades, [OmbuLabs.ai](https://www.ombulabs.ai)'s fixed-cost maintenance service Bonsai, and how developers can maintain strong coding practices while adopting AI tools: [IndieRails](https://www.indierails.com/69)
-
-## Code with Jason (Episode #298)
-
-Jason and I explored how AI can facilitate Rails framework upgrades, using AI as a tool to unblock development challenges, and potential risks of AI-generated code: [Code with Jason](https://www.codewithjason.com/podcast/18440337-298-ai-assisted-rails-upgrades-with-ernesto-tagwerker/)
-
-## Rails Business (Episode #13)
-
-I talked about my work in Ruby on Rails upgrades and AI solutions, technical debt management, and developer onboarding strategies: [Rails Business](https://www.railsbusiness.com/2435951/episodes/17440055-ernesto-tagwerker)
-
-## Code and the Coding Coders who Code it (Episode #10)
-
-I joined Drew Bragg to discuss FastRuby.io's Tune audit, open source projects, how the team balances educating the community on Rails upgrades while making it the main business, and strategies to onboard junior developers: [Code and the Coding Coders who Code it](https://podcast.drbragg.dev/episodes/episode-10-ernesto-tagwerker/)
-
-## IndieRails (Episode #9)
-
-In this earlier episode, I discussed my entrepreneurial journey from freelancing to founding an agency, managing distributed international teams, and developing productized service offerings: [IndieRails](https://www.indierails.com/9)
-
-## One of 8 Billion (Episode #134)
-
-I reflected on lessons learned from my parents about protecting time to focus on what matters most, building a company culture that values employee wellbeing, and developing greater emotional intelligence: [One of 8 Billion](https://ten7.com/podcast/episode/ernesto-tagwerker-precious-value-time)
-
-## The Ruby on Rails Podcast (Episode #390)
-
-I discussed code quality in Ruby development, what it means, how it's perceived, and shared insights from maintaining ruby-critic and skunk: [The Ruby on Rails Podcast](https://www.therubyonrailspodcast.com/390)
-
-## Computer Science: Just the Useful Bits (Episode #15)
-
-I talked about my educational journey at a competitive public university in Argentina, acquiring software development skills alongside business and management knowledge: [Just the Useful Bits](https://podcasts.apple.com/us/podcast/with-ernesto-tagwerker-learning-programming-business/id1493009674?i=1000512107588)
-
-## Rubber Duck Dev Show (Episode #67)
-
-We explored the practical steps developers should take after a RubyCritic analysis, interpreting code quality recommendations, and using Skunk to prioritize refactoring efforts: [Rubber Duck Dev Show](https://www.rubberduckdevshow.com/episodes/67-what-happens-after-rubycritic-with-ernesto-tagwerker/)
-
-## Maintainable (Episode #43)
-
-I discussed how to identify and measure technical debt, tools and metrics for quantifying it, and strategies for Ruby on Rails upgrades: [Maintainable](https://maintainable.fm/episodes/ernesto-tagwerker-tracking-technical-debt-with-metrics-aka-stink-score)
-
-## Rails with Jason (Episode #20)
-
-Jason and I talked about upgrading Rails applications, my experience at FastRuby.io, speaking at conferences, finding freelancing clients, and assessing code quality: [Rails with Jason](https://www.codewithjason.com/rails-upgrades-ernesto-tagwerker-rails-jason-podcast/)
-
-## Rails with Jason (Episode #8)
-
-Jason Swett and I discussed how we approach working on large Rails applications and methods for writing useful tests: [Rails with Jason](https://www.codewithjason.com/rails-with-jason-podcast/ernesto-tagwerker/)
-
-## Remote Ruby (Episode #46)
-
-I talked with Jason Charnes and Chris Oliver about getting started with Ruby, consulting, open source, and Ruby on Rails upgrades: [Remote Ruby](https://remoteruby.transistor.fm/46)
-
-## The Get Paid Podcast (Episode #15)
-
-I talked to Claire about my consulting business, lean startup, building minimum viable products, and bootstrapping: [The Get Paid Podcast](https://clairepells.com/15/)
+<style>
+.page-header {
+  background: var(--color-bg-dark, #1a1a2e);
+  color: #fff;
+  padding: calc(80px + var(--space-lg, 4rem)) 0 var(--space-lg, 4rem);
+  text-align: center;
+}
+.page-header h1 {
+  color: #fff;
+  margin-bottom: var(--space-sm, 1rem);
+}
+.page-header .lead {
+  max-width: 600px;
+  margin: 0 auto;
+  color: rgba(255,255,255,0.8);
+}
+.podcasts-list {
+  padding: var(--space-xl, 6rem) 0;
+}
+.year-section {
+  margin-bottom: var(--space-lg, 4rem);
+}
+.year-heading {
+  font-size: 1.5rem;
+  color: var(--color-primary, #9b2335);
+  border-bottom: 2px solid var(--color-border, #e0e0e0);
+  padding-bottom: var(--space-sm, 1rem);
+  margin-bottom: var(--space-md, 2rem);
+}
+.podcast-item {
+  background: var(--color-bg-alt, #f8f9fa);
+  padding: var(--space-md, 2rem);
+  border-radius: var(--border-radius, 8px);
+  margin-bottom: var(--space-md, 2rem);
+}
+.podcast-item h3 {
+  margin: 0 0 var(--space-xs, 0.5rem);
+}
+.podcast-item h3 a {
+  color: var(--color-secondary, #2c3e50);
+}
+.podcast-item h3 a:hover {
+  color: var(--color-primary, #9b2335);
+}
+.podcast-meta {
+  color: var(--color-primary, #9b2335);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-sm, 1rem);
+}
+.podcast-description {
+  color: var(--color-text-light, #666);
+  margin-bottom: var(--space-sm, 1rem);
+}
+.podcast-link {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.podcast-cta {
+  background: var(--color-bg-alt, #f8f9fa);
+  padding: var(--space-xl, 6rem) 0;
+  text-align: center;
+}
+.podcast-cta h2 {
+  margin-bottom: var(--space-sm, 1rem);
+}
+.podcast-cta p {
+  max-width: 600px;
+  margin: 0 auto var(--space-md, 2rem);
+  color: var(--color-text-light, #666);
+}
+</style>
