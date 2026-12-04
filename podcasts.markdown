@@ -100,7 +100,11 @@ description: "Podcast and interview appearances by Ernesto Tagwerker on software
 }
 .podcast-link {
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 0;
 }
 .podcast-cta {
   background: var(--color-bg-alt, #f8f9fa);

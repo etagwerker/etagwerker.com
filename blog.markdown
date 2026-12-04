@@ -72,6 +72,10 @@ description: "Articles about software development, AI, Ruby on Rails upgrades, t
 }
 .read-more {
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 0;
 }
 </style>

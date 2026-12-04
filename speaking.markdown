@@ -118,12 +118,13 @@ description: "Conference talks, keynotes, and workshops by Ernesto Tagwerker on 
 }
 .talk-type {
   background: var(--color-bg-alt, #f8f9fa);
-  padding: 0.25rem 0.75rem;
+  padding: 0.5rem 1rem;
   border-radius: 20px;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--color-text-muted, #888);
+  white-space: nowrap;
 }
 .talk-meta {
   color: var(--color-primary, #9b2335);
@@ -153,8 +154,9 @@ description: "Conference talks, keynotes, and workshops by Ernesto Tagwerker on 
   flex-wrap: wrap;
 }
 .btn-sm {
-  padding: 0.5rem 1rem;
-  font-size: 0.85rem;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.9rem;
+  min-height: 44px;
 }
 .speaking-cta {
   background: var(--color-bg-alt, #f8f9fa);

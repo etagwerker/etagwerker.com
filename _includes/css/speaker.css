@@ -83,7 +83,9 @@ img {
 
 /* Buttons */
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 0.875rem 1.75rem;
   font-size: 1rem;
   font-weight: 700;
@@ -93,6 +95,8 @@ img {
   transition: all var(--transition);
   cursor: pointer;
   border: 2px solid transparent;
+  min-height: 48px;
+  text-align: center;
 }
 
 .btn-primary {
@@ -184,19 +188,24 @@ img {
 .nav-toggle {
   display: none;
   flex-direction: column;
-  gap: 5px;
+  gap: 6px;
   background: none;
   border: none;
   cursor: pointer;
-  padding: 5px;
+  padding: 10px;
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+  align-items: center;
 }
 
 .nav-toggle span {
   display: block;
-  width: 25px;
+  width: 24px;
   height: 3px;
   background: var(--color-secondary);
   transition: var(--transition);
+  border-radius: 2px;
 }
 
 /* Hero Section */
@@ -380,14 +389,16 @@ img {
 .topic-tag {
   display: inline-block;
   margin-top: var(--space-sm);
-  padding: 0.25rem 0.75rem;
+  padding: 0.5rem 1rem;
   background: var(--color-primary);
   color: #fff;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   border-radius: 20px;
+  min-height: 44px;
+  line-height: 1.5;
 }
 
 /* Featured Talks */
@@ -803,7 +814,8 @@ lite-youtube iframe {
   align-items: center;
   gap: var(--space-xs);
   color: rgba(255, 255, 255, 0.8);
-  padding: var(--space-xs) 0;
+  padding: 0.75rem 0;
+  min-height: 44px;
   transition: var(--transition);
 }
 
@@ -813,6 +825,8 @@ lite-youtube iframe {
 
 .social-link svg {
   flex-shrink: 0;
+  width: 24px;
+  height: 24px;
 }
 
 .media-kit-cta {
@@ -864,8 +878,10 @@ lite-youtube iframe {
 .footer-col a {
   display: block;
   color: rgba(255, 255, 255, 0.8);
-  padding: var(--space-xs) 0;
-  font-size: 0.95rem;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+  min-height: 44px;
+  line-height: 1.5;
 }
 
 .footer-col a:hover {
@@ -984,16 +1000,8 @@ lite-youtube iframe {
   }
 }
 
-@media (max-width: 768px) {
-  :root {
-    --space-lg: 3rem;
-    --space-xl: 4rem;
-  }
-  
-  h2 {
-    font-size: 2rem;
-  }
-  
+/* Tablet and below: show mobile nav toggle */
+@media (max-width: 1024px) {
   .nav-links {
     display: none;
     position: absolute;
@@ -1004,6 +1012,14 @@ lite-youtube iframe {
     flex-direction: column;
     padding: var(--space-md);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    gap: 0;
+  }
+  
+  .nav-links a {
+    padding: 0.75rem var(--space-md);
+    min-height: 44px;
+    display: flex;
+    align-items: center;
   }
   
   .nav-links.nav-open {
@@ -1012,6 +1028,18 @@ lite-youtube iframe {
   
   .nav-toggle {
     display: flex;
+  }
+}
+
+/* Phone-specific styles */
+@media (max-width: 768px) {
+  :root {
+    --space-lg: 3rem;
+    --space-xl: 4rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
   }
   
   .hero-title {
@@ -1051,4 +1079,102 @@ section[id] {
 .lead {
   font-size: 1.25rem;
   line-height: 1.8;
+}
+
+/* Landscape phone optimizations */
+@media (max-width: 915px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(70px + var(--space-md));
+    padding-bottom: var(--space-md);
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  
+  .hero-tagline {
+    font-size: 1rem;
+  }
+  
+  .hero-image img {
+    max-height: 50vh;
+    width: auto;
+    object-fit: contain;
+  }
+  
+  .value-stats {
+    flex-direction: row;
+  }
+  
+  .stat {
+    min-width: 120px;
+    padding: var(--space-sm);
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+}
+
+/* iOS safe area support */
+@supports (padding: env(safe-area-inset-left)) {
+  .speaker-nav .nav-container {
+    padding-left: max(var(--space-md), env(safe-area-inset-left));
+    padding-right: max(var(--space-md), env(safe-area-inset-right));
+  }
+  
+  .container {
+    padding-left: max(var(--space-md), env(safe-area-inset-left));
+    padding-right: max(var(--space-md), env(safe-area-inset-right));
+  }
+  
+  .speaker-footer .footer-container {
+    padding-left: max(var(--space-md), env(safe-area-inset-left));
+    padding-right: max(var(--space-md), env(safe-area-inset-right));
+    padding-bottom: max(var(--space-md), env(safe-area-inset-bottom));
+  }
+}
+
+/* Fix 100vh issues on iOS */
+@supports (-webkit-touch-callout: none) {
+  .hero {
+    min-height: -webkit-fill-available;
+  }
+}
+
+/* Ensure images don't stretch */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.gallery-item img,
+.photo-card img {
+  object-fit: cover;
+}
+
+/* Ensure video embeds are responsive */
+.talk-video-embed,
+.talk-video {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.talk-video-embed iframe,
+.talk-video iframe,
+.talk-video-embed lite-youtube,
+.talk-video lite-youtube {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
 }
