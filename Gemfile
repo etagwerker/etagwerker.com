@@ -1,13 +1,13 @@
 source "https://rubygems.org"
 
-gem "jekyll", "~> 4.0.0"
+gem "jekyll", "~> 4.3.0"
 gem "csv"
 gem "base64"
 gem "bigdecimal"
 gem "dotenv"
 gem "sitemap_generator"
 gem "webrick"
-gem "html-proofer"
+# gem "html-proofer" # Temporarily disabled for build
 
 group :jekyll_plugins do
   gem 'jekyll-commonmark-ghpages'

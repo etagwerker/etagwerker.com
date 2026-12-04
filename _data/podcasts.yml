@@ -1,0 +1,154 @@
+# Podcast and Interview Appearances
+# Sorted by date (newest first)
+
+- title: "The Intersection of AI, DX and Technical Debt"
+  show: "Tech Talks Daily"
+  episode: "3477"
+  date: "2024-12-01"
+  year: 2024
+  type: podcast
+  description: "How technical debt affects software teams and why it should be treated as an ongoing health issue. How AI is reshaping approaches to code remediation and developer experience."
+  url: "https://techtalksnetwork.com/podcast/tech-talks-daily/episode/3477-the-intersection-of-ai-dx-and-technical-debt"
+  featured: true
+
+- title: "AI-Assisted Rails Upgrades"
+  show: "IndieRails"
+  episode: "69"
+  date: "2024-10-15"
+  year: 2024
+  type: podcast
+  description: "How AI is reshaping software development, leveraging language models for Rails upgrades, OmbuLabs.ai's fixed-cost maintenance service Bonsai, and maintaining strong coding practices while adopting AI tools."
+  url: "https://www.indierails.com/69"
+  featured: true
+
+- title: "AI-Assisted Rails Upgrades"
+  show: "Code with Jason"
+  episode: "298"
+  date: "2024-09-01"
+  year: 2024
+  type: podcast
+  description: "How AI can facilitate Rails framework upgrades, using AI as a tool to unblock development challenges, and potential risks of AI-generated code."
+  url: "https://www.codewithjason.com/podcast/18440337-298-ai-assisted-rails-upgrades-with-ernesto-tagwerker/"
+  featured: false
+
+- title: "Ruby on Rails Upgrades and AI Solutions"
+  show: "Rails Business"
+  episode: "13"
+  date: "2024-06-01"
+  year: 2024
+  type: podcast
+  description: "Work in Ruby on Rails upgrades and AI solutions, technical debt management, and developer onboarding strategies."
+  url: "https://www.railsbusiness.com/2435951/episodes/17440055-ernesto-tagwerker"
+  featured: false
+
+- title: "FastRuby.io's Tune Audit and Open Source"
+  show: "Code and the Coding Coders who Code it"
+  episode: "10"
+  date: "2023-11-01"
+  year: 2023
+  type: podcast
+  description: "FastRuby.io's Tune audit, open source projects, balancing community education on Rails upgrades while making it the main business, and strategies to onboard junior developers."
+  url: "https://podcast.drbragg.dev/episodes/episode-10-ernesto-tagwerker/"
+  featured: false
+
+- title: "From Freelancing to Founding an Agency"
+  show: "IndieRails"
+  episode: "9"
+  date: "2023-05-01"
+  year: 2023
+  type: podcast
+  description: "Entrepreneurial journey from freelancing to founding an agency, managing distributed international teams, and developing productized service offerings."
+  url: "https://www.indierails.com/9"
+  featured: false
+
+- title: "The Precious Value of Time"
+  show: "One of 8 Billion"
+  episode: "134"
+  date: "2023-03-01"
+  year: 2023
+  type: podcast
+  description: "Lessons learned from parents about protecting time to focus on what matters most, building a company culture that values employee wellbeing, and developing greater emotional intelligence."
+  url: "https://ten7.com/podcast/episode/ernesto-tagwerker-precious-value-time"
+  featured: false
+
+- title: "Code Quality in Ruby Development"
+  show: "The Ruby on Rails Podcast"
+  episode: "390"
+  date: "2022-08-01"
+  year: 2022
+  type: podcast
+  description: "Code quality in Ruby development, what it means, how it's perceived, and insights from maintaining ruby-critic and skunk."
+  url: "https://www.therubyonrailspodcast.com/390"
+  featured: true
+
+- title: "Learning Programming and Business at University"
+  show: "Computer Science: Just the Useful Bits"
+  episode: "15"
+  date: "2021-02-01"
+  year: 2021
+  type: podcast
+  description: "Educational journey at a competitive public university in Argentina, acquiring software development skills alongside business and management knowledge."
+  url: "https://podcasts.apple.com/us/podcast/with-ernesto-tagwerker-learning-programming-business/id1493009674?i=1000512107588"
+  featured: false
+
+- title: "What Happens After RubyCritic"
+  show: "Rubber Duck Dev Show"
+  episode: "67"
+  date: "2021-01-01"
+  year: 2021
+  type: podcast
+  description: "Practical steps developers should take after a RubyCritic analysis, interpreting code quality recommendations, and using Skunk to prioritize refactoring efforts."
+  url: "https://www.rubberduckdevshow.com/episodes/67-what-happens-after-rubycritic-with-ernesto-tagwerker/"
+  featured: false
+
+- title: "Tracking Technical Debt with Metrics"
+  show: "Maintainable"
+  episode: "43"
+  date: "2020-01-28"
+  year: 2020
+  type: podcast
+  description: "How to identify and measure technical debt, tools and metrics for quantifying it, and strategies for Ruby on Rails upgrades."
+  url: "https://maintainable.fm/episodes/ernesto-tagwerker-tracking-technical-debt-with-metrics-aka-stink-score"
+  video_url: "https://www.youtube.com/watch?v=-v6xeqqAbP4"
+  video_id: "-v6xeqqAbP4"
+  featured: true
+
+- title: "Rails Upgrades and Code Quality"
+  show: "Code with Jason"
+  episode: "20"
+  date: "2019-09-01"
+  year: 2019
+  type: podcast
+  description: "Upgrading Rails applications, experience at FastRuby.io, speaking at conferences, finding freelancing clients, and assessing code quality."
+  url: "https://www.codewithjason.com/rails-upgrades-ernesto-tagwerker-rails-jason-podcast/"
+  featured: false
+
+- title: "Working on Large Rails Applications"
+  show: "Rails with Jason"
+  episode: "8"
+  date: "2019-06-01"
+  year: 2019
+  type: podcast
+  description: "How to approach working on large Rails applications and methods for writing useful tests."
+  url: "https://www.codewithjason.com/rails-with-jason-podcast/ernesto-tagwerker/"
+  featured: false
+
+- title: "Getting Started with Ruby and Consulting"
+  show: "Remote Ruby"
+  episode: "46"
+  date: "2019-08-01"
+  year: 2019
+  type: podcast
+  description: "Getting started with Ruby, consulting, open source, and Ruby on Rails upgrades."
+  url: "https://remoteruby.transistor.fm/46"
+  featured: false
+
+- title: "Consulting, Lean Startup, and Bootstrapping"
+  show: "The Get Paid Podcast"
+  episode: "15"
+  date: "2016-03-01"
+  year: 2016
+  type: podcast
+  description: "Consulting business, lean startup, building minimum viable products, and bootstrapping."
+  url: "https://clairepells.com/15/"
+  featured: false

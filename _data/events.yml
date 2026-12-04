@@ -1,0 +1,54 @@
+# Events where Ernesto has spoken
+# Extracted from verified talks and videos
+
+- name: "Blue Ridge Ruby"
+  year: 2026
+  location: "Asheville, NC, USA"
+
+- name: "Sin City Ruby"
+  year: 2024
+  location: "Las Vegas, NV, USA"
+
+- name: "RubyConf Mini"
+  year: 2022
+  location: "Providence, RI, USA"
+
+- name: "RubyKaigi Takeout"
+  year: 2020
+  location: "Online (Japan)"
+
+- name: "RubyConf AU"
+  year: 2020
+  location: "Melbourne, Australia"
+
+- name: "RubyConf"
+  year: 2019
+  location: "Nashville, TN, USA"
+
+- name: "SolidusConf"
+  year: 2019
+  location: "Salt Lake City, UT, USA"
+
+- name: "Southeast Ruby"
+  year: 2019
+  location: "Nashville, TN, USA"
+
+- name: "RailsConf"
+  year: 2019
+  location: "Minneapolis, MN, USA"
+
+- name: "Southeast Ruby"
+  year: 2017
+  location: "Nashville, TN, USA"
+
+- name: "RobinTech"
+  year: 2014
+  location: "Argentina"
+
+- name: "RubyConf Uruguay"
+  year: 2013
+  location: "Montevideo, Uruguay"
+
+- name: "RubyConf Argentina"
+  year: 2012
+  location: "Buenos Aires, Argentina"

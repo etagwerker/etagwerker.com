@@ -1,0 +1,32 @@
+<header class="speaker-nav">
+  <div class="nav-container">
+    <a href="/" class="nav-logo">Ernesto Tagwerker</a>
+    <nav class="nav-links">
+      <a href="/#about">About</a>
+      <a href="/speaking/">Talks</a>
+      <a href="/podcasts/">Podcasts</a>
+      <a href="/media-kit/">Media Kit</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#contact" class="nav-cta">Book Ernesto</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav-links');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function() {
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('nav-open');
+    });
+  }
+});
+</script>

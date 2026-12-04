@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+  {% include head.html %}
+
+  <body class="speaker-page">
+
+    {% include speaker_nav.html %}
+
+    <main class="speaker-content">
+      {{ content }}
+    </main>
+
+    {% include speaker_footer.html %}
+
+    <!-- Lite YouTube Embed for lazy loading videos -->
+    <script>
+    class LiteYTEmbed extends HTMLElement {
+      connectedCallback() {
+        this.videoId = this.getAttribute('videoid');
+        let playBtn = this.querySelector('.lty-playbtn');
+        this.playLabel = (playBtn && playBtn.getAttribute('aria-label')) || this.getAttribute('playlabel') || 'Play';
+        if (!this.style.backgroundImage) {
+          this.style.backgroundImage = `url("https://i.ytimg.com/vi/${this.videoId}/hqdefault.jpg")`;
+        }
+        if (!playBtn) {
+          playBtn = document.createElement('button');
+          playBtn.type = 'button';
+          playBtn.classList.add('lty-playbtn');
+          this.append(playBtn);
+        }
+        if (!playBtn.hasAttribute('aria-label')) {
+          playBtn.setAttribute('aria-label', this.playLabel);
+        }
+        this.addEventListener('pointerover', LiteYTEmbed.warmConnections, {once: true});
+        this.addEventListener('click', this.addIframe);
+      }
+      static addPrefetch(kind, url, as) {
+        const linkEl = document.createElement('link');
+        linkEl.rel = kind;
+        linkEl.href = url;
+        if (as) linkEl.as = as;
+        document.head.append(linkEl);
+      }
+      static warmConnections() {
+        if (LiteYTEmbed.preconnected) return;
+        LiteYTEmbed.addPrefetch('preconnect', 'https://www.youtube-nocookie.com');
+        LiteYTEmbed.addPrefetch('preconnect', 'https://www.google.com');
+        LiteYTEmbed.preconnected = true;
+      }
+      addIframe(e) {
+        if (this.classList.contains('lyt-activated')) return;
+        e.preventDefault();
+        this.classList.add('lyt-activated');
+        const params = new URLSearchParams(this.getAttribute('params') || []);
+        params.append('autoplay', '1');
+        params.append('playsinline', '1');
+        const iframeEl = document.createElement('iframe');
+        iframeEl.width = 560;
+        iframeEl.height = 315;
+        iframeEl.title = this.playLabel;
+        iframeEl.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+        iframeEl.allowFullscreen = true;
+        iframeEl.src = `https://www.youtube-nocookie.com/embed/${this.videoId}?${params.toString()}`;
+        this.append(iframeEl);
+        iframeEl.focus();
+      }
+    }
+    customElements.define('lite-youtube', LiteYTEmbed);
+    </script>
+
+    <!-- Google tag (gtag.js) with hostname guard -->
+    <script>
+    if (location.hostname.endsWith('etagwerker.com')) {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-KWLW0D6KLT';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KWLW0D6KLT');
+    }
+    </script>
+  </body>
+</html>

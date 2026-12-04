@@ -57,9 +57,15 @@
   {% elsif site.meta_description %}
     <meta property="og:description" content="{{ site.meta_description }}">
   {% endif %}
+  {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
+    <meta property="og:image" content="{{ site.url }}/assets/images/speaking/ernesto-concert-hall-stage.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="800">
+    <meta property="og:image:alt" content="Ernesto Tagwerker speaking at a conference">
+  {% endif %}
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="{% if page.layout == 'speaker' or page.layout == 'speaker-page' %}summary_large_image{% else %}summary{% endif %}">
   <meta name="twitter:site" content="{{ site.author }}">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.name }}{% endif %}">
   {% if page.description %}
@@ -67,13 +73,68 @@
   {% elsif site.meta_description %}
     <meta name="twitter:description" content="{{ site.meta_description }}">
   {% endif %}
+  {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
+    <meta name="twitter:image" content="{{ site.url }}/assets/images/speaking/ernesto-concert-hall-stage.jpg">
+    <meta name="twitter:image:alt" content="Ernesto Tagwerker speaking at a conference">
+  {% endif %}
+
+  <!-- JSON-LD Person Schema (for speaker pages) -->
+  {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ernesto Tagwerker",
+    "url": "https://etagwerker.com",
+    "image": "https://etagwerker.com/assets/images/speaking/ernesto-speaking-hero.jpg",
+    "jobTitle": "Founder & CTO",
+    "worksFor": [
+      {
+        "@type": "Organization",
+        "name": "OmbuLabs.ai",
+        "url": "https://www.ombulabs.ai"
+      },
+      {
+        "@type": "Organization",
+        "name": "FastRuby.io",
+        "url": "https://www.fastruby.io"
+      }
+    ],
+    "description": "Keynote speaker and technical debt expert helping engineering teams escape the tar pit through practical strategies for managing technical debt, AI-assisted development, and sustainable code quality.",
+    "knowsAbout": ["Technical Debt", "Ruby on Rails", "Code Quality", "AI-assisted Development", "Open Source"],
+    "sameAs": [
+      "https://www.linkedin.com/in/etagwerker/",
+      "https://github.com/etagwerker",
+      "https://x.com/etagwerker",
+      "https://bsky.app/profile/etagwerker.com",
+      "https://mastodon.social/@etagwerker",
+      "https://speakerdeck.com/etagwerker"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA",
+      "addressCountry": "US"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Universidad de Buenos Aires"
+    },
+    "nationality": "Argentine"
+  }
+  </script>
+  {% endif %}
 
   <!-- CSS (inlined to eliminate render-blocking requests) -->
   <style>
+  {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
+  {% include css/speaker.css %}
+  {% else %}
   {% include css/poole.css %}
   {% include css/syntax.css %}
   {% include css/hyde.css %}
   {% include css/etagwerker.css %}
+  {% endif %}
   </style>
 
   <!-- Google Fonts -->
