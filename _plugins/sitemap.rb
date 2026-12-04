@@ -11,6 +11,7 @@ Jekyll::Hooks.register :site, :post_write do |site|
   exclude_patterns = [
     /\/404\.html$/,
     /\/google[a-z0-9]+\.html$/,  # Google verification files
+    /\/page\d+\//,               # Pagination pages are noindex (see _includes/head.html)
   ]
 
   # Always generate absolute URLs using the canonical HTTPS domain
@@ -30,11 +31,7 @@ Jekyll::Hooks.register :site, :post_write do |site|
       next if url_path == "/"
 
       # Determine priority and changefreq based on page type
-      if url_path =~ /\/page\d+\//
-        # Pagination pages: low priority
-        priority = 0.3
-        freq = "weekly"
-      elsif url_path =~ /\/authors\//
+      if url_path =~ /\/authors\//
         priority = 0.3
         freq = "monthly"
       else

@@ -2,10 +2,4 @@
 User-agent: *
 Allow: /
 
-# Block Google verification file from indexing
-Disallow: /googleb4dca84d75411829.html
-
-# Block 404 page
-Disallow: /404.html
-
 Sitemap: https://etagwerker.com/sitemap.xml
