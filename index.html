@@ -8,20 +8,73 @@ description: "Ernesto Tagwerker is a keynote speaker, Ruby on Rails expert, and 
 <!-- Hero -->
 <section class="hero" id="hero">
   <div class="hero-media">
-    <img
-      src="/assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg"
-      srcset="/assets/images/speaking/ernesto-ombulabs-meetup-640.jpg 640w,
-              /assets/images/speaking/ernesto-ombulabs-meetup-960.jpg 960w,
-              /assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg 1280w,
-              /assets/images/speaking/ernesto-ombulabs-meetup-1920.jpg 1920w,
-              /assets/images/speaking/ernesto-ombulabs-meetup-2560.jpg 2560w"
-      sizes="100vw"
-      width="1280"
-      height="847"
-      alt="Ernesto Tagwerker presenting on stage about OmbuLabs.AI"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async">
+    <picture>
+      <!-- Portrait phones: 4:5 crop tightly framed on Ernesto -->
+      <source
+        media="(max-width: 1024px) and (orientation: portrait)"
+        type="image/avif"
+        srcset="/assets/images/speaking/ernesto-hero-portrait-430.avif 430w,
+                /assets/images/speaking/ernesto-hero-portrait-645.avif 645w,
+                /assets/images/speaking/ernesto-hero-portrait-860.avif 860w,
+                /assets/images/speaking/ernesto-hero-portrait-1075.avif 1075w,
+                /assets/images/speaking/ernesto-hero-portrait-1290.avif 1290w,
+                /assets/images/speaking/ernesto-hero-portrait-1400.avif 1400w"
+        sizes="100vw">
+      <source
+        media="(max-width: 1024px) and (orientation: portrait)"
+        type="image/webp"
+        srcset="/assets/images/speaking/ernesto-hero-portrait-430.webp 430w,
+                /assets/images/speaking/ernesto-hero-portrait-645.webp 645w,
+                /assets/images/speaking/ernesto-hero-portrait-860.webp 860w,
+                /assets/images/speaking/ernesto-hero-portrait-1075.webp 1075w,
+                /assets/images/speaking/ernesto-hero-portrait-1290.webp 1290w,
+                /assets/images/speaking/ernesto-hero-portrait-1400.webp 1400w"
+        sizes="100vw">
+      <source
+        media="(max-width: 1024px) and (orientation: portrait)"
+        type="image/jpeg"
+        srcset="/assets/images/speaking/ernesto-hero-portrait-430.jpg 430w,
+                /assets/images/speaking/ernesto-hero-portrait-645.jpg 645w,
+                /assets/images/speaking/ernesto-hero-portrait-860.jpg 860w,
+                /assets/images/speaking/ernesto-hero-portrait-1075.jpg 1075w,
+                /assets/images/speaking/ernesto-hero-portrait-1290.jpg 1290w,
+                /assets/images/speaking/ernesto-hero-portrait-1400.jpg 1400w"
+        sizes="100vw">
+      <!-- Tablet / desktop / landscape: wider crop, Ernesto left-prominent -->
+      <source
+        type="image/avif"
+        srcset="/assets/images/speaking/ernesto-hero-wide-800.avif 800w,
+                /assets/images/speaking/ernesto-hero-wide-960.avif 960w,
+                /assets/images/speaking/ernesto-hero-wide-1280.avif 1280w,
+                /assets/images/speaking/ernesto-hero-wide-1600.avif 1600w,
+                /assets/images/speaking/ernesto-hero-wide-1920.avif 1920w,
+                /assets/images/speaking/ernesto-hero-wide-2400.avif 2400w"
+        sizes="100vw">
+      <source
+        type="image/webp"
+        srcset="/assets/images/speaking/ernesto-hero-wide-800.webp 800w,
+                /assets/images/speaking/ernesto-hero-wide-960.webp 960w,
+                /assets/images/speaking/ernesto-hero-wide-1280.webp 1280w,
+                /assets/images/speaking/ernesto-hero-wide-1600.webp 1600w,
+                /assets/images/speaking/ernesto-hero-wide-1920.webp 1920w,
+                /assets/images/speaking/ernesto-hero-wide-2400.webp 2400w"
+        sizes="100vw">
+      <img
+        src="/assets/images/speaking/ernesto-hero-wide-1600.jpg"
+        srcset="/assets/images/speaking/ernesto-hero-wide-800.jpg 800w,
+                /assets/images/speaking/ernesto-hero-wide-960.jpg 960w,
+                /assets/images/speaking/ernesto-hero-wide-1280.jpg 1280w,
+                /assets/images/speaking/ernesto-hero-wide-1600.jpg 1600w,
+                /assets/images/speaking/ernesto-hero-wide-1920.jpg 1920w,
+                /assets/images/speaking/ernesto-hero-wide-2400.jpg 2400w"
+        sizes="100vw"
+        width="1600"
+        height="1200"
+        alt="Ernesto Tagwerker presenting on stage about OmbuLabs.AI"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async">
+    </picture>
   </div>
   <div class="hero-panel">
     <div class="hero-content">
