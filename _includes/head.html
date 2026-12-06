@@ -125,9 +125,15 @@
   </script>
   {% endif %}
 
+  {% if page.layout == 'speaker' or page.layout == 'speaker-page' or page.layout == 'post' %}
+  <link rel="preload" href="/assets/fonts/playfair-display-v40-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-sans-3-v20-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+  {% endif %}
+
   <!-- CSS (inlined to eliminate render-blocking requests) -->
   <style>
   {% if page.layout == 'speaker' or page.layout == 'speaker-page' or page.layout == 'post' %}
+  {% include css/fonts.css %}
   {% include css/speaker.css %}
   {% include css/syntax.css %}
   {% else %}
@@ -137,11 +143,6 @@
   {% include css/etagwerker.css %}
   {% endif %}
   </style>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=Abril+Fatface&display=optional">
 
   <!-- Icons -->
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-144-precomposed.png">

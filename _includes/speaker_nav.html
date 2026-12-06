@@ -1,13 +1,16 @@
-<header class="speaker-nav">
+<header class="speaker-nav" id="site-nav">
   <div class="nav-container">
-    <a href="/" class="nav-logo">Ernesto Tagwerker</a>
-    <nav class="nav-links">
+    <a href="/" class="nav-logo" aria-label="ET, Ernesto Tagwerker home">
+      <span class="nav-logo-mono" aria-hidden="true">ET</span>
+      <span class="nav-logo-full" aria-hidden="true">Ernesto Tagwerker</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
       <a href="/#about">About</a>
       <a href="/speaking/">Talks</a>
       <a href="/podcasts/">Podcasts</a>
       <a href="/media-kit/">Media Kit</a>
       <a href="/blog/">Blog</a>
-      <a href="/#contact" class="nav-cta">Book Ernesto</a>
+      <a href="/#contact" class="nav-cta">Book a keynote</a>
     </nav>
     <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
       <span></span>
@@ -21,12 +24,23 @@
 document.addEventListener('DOMContentLoaded', function() {
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('.nav-links');
+  const siteNav = document.getElementById('site-nav');
+
   if (toggle && nav) {
     toggle.addEventListener('click', function() {
       const expanded = this.getAttribute('aria-expanded') === 'true';
       this.setAttribute('aria-expanded', !expanded);
       nav.classList.toggle('nav-open');
     });
+  }
+
+  if (siteNav && document.body.classList.contains('is-home')) {
+    var onScroll = function() {
+      if (window.scrollY > 40) siteNav.classList.add('is-scrolled');
+      else siteNav.classList.remove('is-scrolled');
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
   }
 });
 </script>

@@ -3,7 +3,7 @@
 
   {% include head.html %}
 
-  <body class="speaker-page">
+  <body class="speaker-page{% if page.title == 'Home' %} is-home{% endif %}">
 
     {% include speaker_nav.html %}
 
