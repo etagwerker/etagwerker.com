@@ -4,15 +4,20 @@
       <span class="nav-logo-mono" aria-hidden="true">ET</span>
       <span class="nav-logo-full" aria-hidden="true">Ernesto Tagwerker</span>
     </a>
-    <nav class="nav-links" aria-label="Primary">
+    <nav class="nav-links" id="primary-nav" aria-label="Primary">
       <a href="/#about">About</a>
-      <a href="/speaking/">Talks</a>
+      <a href="/speaking/">Speaking</a>
       <a href="/podcasts/">Podcasts</a>
       <a href="/media-kit/">Media Kit</a>
       <a href="/blog/">Blog</a>
-      <a href="/#contact" class="nav-cta">Book a keynote</a>
+      <a href="/#contact" class="nav-cta">Let's talk</a>
     </nav>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="primary-nav">
       <span></span>
       <span></span>
       <span></span>
@@ -25,13 +30,85 @@ document.addEventListener('DOMContentLoaded', function() {
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('.nav-links');
   const siteNav = document.getElementById('site-nav');
+  const mq = window.matchMedia('(max-width: 1024px)');
 
-  if (toggle && nav) {
-    toggle.addEventListener('click', function() {
-      const expanded = this.getAttribute('aria-expanded') === 'true';
-      this.setAttribute('aria-expanded', !expanded);
-      nav.classList.toggle('nav-open');
+  if (!toggle || !nav) return;
+
+  var lastFocused = null;
+  var focusablesSelector = 'a[href], button:not([disabled])';
+
+  function getFocusable() {
+    var items = Array.prototype.slice.call(nav.querySelectorAll(focusablesSelector));
+    items.push(toggle);
+    return items;
+  }
+
+  function setOpen(open) {
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    nav.classList.toggle('nav-open', open);
+    document.body.classList.toggle('nav-menu-open', open);
+    document.documentElement.classList.toggle('nav-menu-open', open);
+
+    if (open) {
+      lastFocused = document.activeElement;
+      var links = nav.querySelectorAll('a');
+      if (links.length) links[0].focus();
+    } else if (lastFocused && typeof lastFocused.focus === 'function') {
+      lastFocused.focus();
+      lastFocused = null;
+    }
+  }
+
+  function isOpen() {
+    return toggle.getAttribute('aria-expanded') === 'true';
+  }
+
+  toggle.addEventListener('click', function() {
+    if (!mq.matches) return;
+    setOpen(!isOpen());
+  });
+
+  nav.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      if (mq.matches && isOpen()) setOpen(false);
     });
+  });
+
+  document.addEventListener('keydown', function(e) {
+    if (!isOpen() || !mq.matches) return;
+
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      setOpen(false);
+      return;
+    }
+
+    if (e.key !== 'Tab') return;
+
+    var focusable = getFocusable();
+    if (!focusable.length) return;
+
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
+
+  function onBreakpointChange() {
+    if (!mq.matches && isOpen()) setOpen(false);
+  }
+
+  if (typeof mq.addEventListener === 'function') {
+    mq.addEventListener('change', onBreakpointChange);
+  } else if (typeof mq.addListener === 'function') {
+    mq.addListener(onBreakpointChange);
   }
 
   if (siteNav && document.body.classList.contains('is-home')) {

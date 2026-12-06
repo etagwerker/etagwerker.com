@@ -60,11 +60,11 @@ description: "Conference talks, keynotes, and workshops by Ernesto Tagwerker on 
 
 <section class="speaking-cta">
   <div class="container">
-    <h2>Interested in Having Me Speak?</h2>
+    <h2>Planning an event?</h2>
     <p>I'm available for conference keynotes, technical workshops, podcast appearances, and corporate training sessions.</p>
     <div class="cta-buttons">
-      <a href="/#contact" class="btn btn-primary">Get in Touch</a>
-      <a href="/media-kit/" class="btn btn-secondary">Speaker Kit</a>
+      <a href="/#contact" class="btn btn-primary">Let's talk</a>
+      <a href="/media-kit/" class="btn btn-secondary">Speaker kit</a>
     </div>
   </div>
 </section>

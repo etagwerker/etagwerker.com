@@ -156,9 +156,9 @@ Ernesto has spoken at conferences across five countries including RubyConf, Rail
 
 <section class="contact-cta">
   <div class="container">
-    <h2>Ready to Book Ernesto?</h2>
-    <p>Have questions about topics, availability, or logistics? Get in touch!</p>
-    <a href="/#contact" class="btn btn-primary">Contact Ernesto</a>
+    <h2>Questions about topics or logistics?</h2>
+    <p>Happy to help with bios, slides, and scheduling.</p>
+    <a href="/#contact" class="btn btn-primary">Let's talk</a>
   </div>
 </section>
 

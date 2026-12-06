@@ -39,9 +39,9 @@ description: "Podcast and interview appearances by Ernesto Tagwerker on software
 
 <section class="podcast-cta">
   <div class="container">
-    <h2>Invite Me on Your Podcast</h2>
+    <h2>Have a podcast?</h2>
     <p>I enjoy discussing technical debt, code quality, Rails upgrades, AI-assisted development, open source, and entrepreneurship.</p>
-    <a href="/#contact" class="btn btn-primary">Get in Touch</a>
+    <a href="/#contact" class="btn btn-primary">Let's talk</a>
   </div>
 </section>
 
