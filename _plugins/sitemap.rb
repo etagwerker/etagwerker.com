@@ -11,6 +11,8 @@ Jekyll::Hooks.register :site, :post_write do |site|
   exclude_patterns = [
     /\/404\.html$/,
     /\/google[a-z0-9]+\.html$/,  # Google verification files
+    /\/talks\/?$/,               # Redirect page for /talks/ → /speaking/
+    /\/talks\/index\.html$/,
   ]
 
   # Always generate absolute URLs using the canonical HTTPS domain
@@ -36,6 +38,9 @@ Jekyll::Hooks.register :site, :post_write do |site|
         freq = "weekly"
       elsif url_path =~ /\/authors\//
         priority = 0.3
+        freq = "monthly"
+      elsif url_path =~ /^\/(speaking|podcasts|media-kit)\/?$/
+        priority = 0.9
         freq = "monthly"
       else
         # Blog posts and content pages
