@@ -215,7 +215,7 @@ section:nth-child(even) {
   padding: 0.5rem 1rem;
   border-radius: var(--border-radius, 8px);
   cursor: pointer;
-  font-size: 0.85rem;
+  font-size: 14px;
 }
 .copy-btn:hover {
   background: var(--color-primary, #9b2335);
@@ -243,9 +243,9 @@ section:nth-child(even) {
   margin: 0 0 var(--space-xs, 0.5rem);
 }
 .photo-info p {
-  color: var(--color-text-light, #666);
+  color: var(--color-text-light, #444);
   margin-bottom: var(--space-sm, 1rem);
-  font-size: 0.95rem;
+  font-size: 14px;
 }
 .topics-list {
   display: grid;
@@ -262,15 +262,16 @@ section:nth-child(even) {
   font-size: 1.25rem;
 }
 .topic-item p {
-  color: var(--color-text-light, #666);
+  color: var(--color-text-light, #444);
   margin-bottom: var(--space-sm, 1rem);
+  font-size: 14px;
 }
 .topic-tag {
   background: var(--color-bg-alt, #f8f9fa);
   padding: 0.25rem 0.75rem;
   border-radius: 20px;
-  font-size: 0.8rem;
-  color: var(--color-text-muted, #888);
+  font-size: 14px;
+  color: var(--color-text-muted, #555);
 }
 .links-grid {
   display: grid;
@@ -284,10 +285,20 @@ section:nth-child(even) {
 }
 .link-item strong {
   display: block;
-  font-size: 0.85rem;
-  color: var(--color-text-muted, #888);
+  font-size: 14px;
+  color: var(--color-text-muted, #555);
   text-transform: uppercase;
   margin-bottom: 0.25rem;
+}
+.link-item a {
+  font-size: 14px;
+}
+.photos-section > .container > p,
+.topics-section > .container > p {
+  font-size: 14px;
+}
+.bio-box blockquote p {
+  font-size: 16px;
 }
 .contact-cta {
   background: var(--color-bg-dark, #1a1a2e) !important;
