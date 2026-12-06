@@ -35,6 +35,18 @@
   slides_url: null
   featured: true
 
+- title: "RubyMem: The Leaky Gems Database for Bundler"
+  event: "RubyKaigi Takeout"
+  date: "2020-09-04"
+  year: 2020
+  location: "Online"
+  type: talk
+  description: "Out of memory errors are tricky—our first reaction is often \"It can't be my code, it must be one of my dependencies!\" Learn about memory leaks, leaky dependencies, and how to use bundler-leak, a community-driven open source tool that checks your Gemfile.lock against the RubyMem advisory database."
+  video_url: "https://www.youtube.com/watch?v=ghaA6LD5OEo"
+  video_id: "ghaA6LD5OEo"
+  slides_url: "https://speakerdeck.com/etagwerker/rubymem-the-leaky-gems-database-for-bundler-at-ruby-kaigi-takeout-2020"
+  featured: true
+
 - title: "Escaping The Tar Pit"
   event: "RubyConf AU"
   date: "2020-02-20"
