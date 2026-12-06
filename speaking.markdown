@@ -70,111 +70,69 @@ description: "Conference talks, keynotes, and workshops by Ernesto Tagwerker on 
 </section>
 
 <style>
-.page-header {
-  background: var(--color-bg-dark, #1a1a2e);
-  color: #fff;
-  padding: calc(80px + var(--space-lg, 4rem)) 0 var(--space-lg, 4rem);
-  text-align: center;
-}
-.page-header h1 {
-  color: #fff;
-  margin-bottom: var(--space-sm, 1rem);
-}
-.page-header .lead {
-  max-width: 700px;
-  margin: 0 auto;
-  color: rgba(255,255,255,0.8);
-}
-.talks-list {
-  padding: var(--space-xl, 6rem) 0;
-}
-.year-section {
-  margin-bottom: var(--space-lg, 4rem);
-}
+.talks-list { padding: var(--space-xl) 0; }
+.year-section { margin-bottom: var(--space-lg); }
 .year-heading {
-  font-size: 1.5rem;
-  color: var(--color-primary, #9b2335);
-  border-bottom: 2px solid var(--color-border, #e0e0e0);
-  padding-bottom: var(--space-sm, 1rem);
-  margin-bottom: var(--space-md, 2rem);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass, #c6a15b);
+  border-bottom: 1px solid var(--hairline, rgba(244,239,230,0.14));
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
 }
 .talk-item {
-  margin-bottom: var(--space-lg, 4rem);
-  padding-bottom: var(--space-md, 2rem);
-  border-bottom: 1px solid var(--color-border, #e0e0e0);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
-.talk-item:last-child {
-  border-bottom: none;
-}
+.talk-item:last-child { border-bottom: none; }
 .talk-header {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: var(--space-sm, 1rem);
+  gap: var(--space-sm);
   flex-wrap: wrap;
 }
-.talk-header h3 {
-  margin: 0;
-}
+.talk-header h3 { margin: 0; color: var(--ivory, #f4efe6); }
 .talk-type {
-  background: var(--color-bg-alt, #f8f9fa);
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  font-size: 0.875rem;
+  background: transparent;
+  padding: 0.35rem 0;
+  border-radius: 0;
+  font-size: 0.8rem;
   font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--color-text-muted, #888);
+  color: var(--ivory-dim, #9e9688);
   white-space: nowrap;
 }
-.talk-meta {
-  color: var(--color-primary, #9b2335);
-  margin: var(--space-xs, 0.5rem) 0;
-}
-.talk-description {
-  color: var(--color-text-light, #666);
-}
+.talk-meta { color: var(--brass, #c6a15b); margin: var(--space-xs) 0; }
+.talk-description { color: var(--ivory-muted, #c9c2b4); }
 .talk-video-embed {
   position: relative;
   padding-bottom: 56.25%;
-  margin: var(--space-md, 2rem) 0;
+  margin: var(--space-md) 0;
   background: #000;
-  border-radius: var(--border-radius, 8px);
   overflow: hidden;
 }
 .talk-video-embed lite-youtube {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
 }
-.talk-links {
-  display: flex;
-  gap: var(--space-sm, 1rem);
-  flex-wrap: wrap;
-}
-.btn-sm {
-  padding: 0.75rem 1.25rem;
-  font-size: 0.9rem;
-  min-height: 44px;
-}
+.talk-links { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
+.btn-sm { padding: 0.7rem 1.2rem; font-size: 0.95rem; min-height: 44px; }
 .speaking-cta {
-  background: var(--color-bg-alt, #f8f9fa);
-  padding: var(--space-xl, 6rem) 0;
-  text-align: center;
+  background: var(--ink-elevated, #141210);
+  padding: var(--space-xl) 0;
+  text-align: left;
+  border-top: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
-.speaking-cta h2 {
-  margin-bottom: var(--space-sm, 1rem);
-}
+.speaking-cta h2 { margin-bottom: var(--space-sm); }
 .speaking-cta p {
-  max-width: 600px;
-  margin: 0 auto var(--space-md, 2rem);
-  color: var(--color-text-light, #666);
+  max-width: 36rem;
+  margin: 0 0 var(--space-md);
+  color: var(--ivory-muted, #c9c2b4);
 }
-.cta-buttons {
-  display: flex;
-  justify-content: center;
-  gap: var(--space-sm, 1rem);
-  flex-wrap: wrap;
-}
+.cta-buttons { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
 </style>

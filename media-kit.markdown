@@ -163,154 +163,134 @@ Ernesto has spoken at conferences across five countries including RubyConf, Rail
 </section>
 
 <style>
-.page-header {
-  background: var(--color-bg-dark, #1a1a2e);
-  color: #fff;
-  padding: calc(80px + var(--space-lg, 4rem)) 0 var(--space-lg, 4rem);
-  text-align: center;
-}
-.page-header h1 {
-  color: #fff;
-  margin-bottom: var(--space-sm, 1rem);
-}
-.page-header .lead {
-  max-width: 600px;
-  margin: 0 auto;
-  color: rgba(255,255,255,0.8);
-}
-section {
-  padding: var(--space-xl, 6rem) 0;
-}
-section:nth-child(even) {
-  background: var(--color-bg-alt, #f8f9fa);
+.bio-section, .photos-section, .topics-section, .links-section {
+  padding: var(--space-xl) 0;
+  border-top: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
 .bio-box {
-  background: #fff;
-  padding: var(--space-md, 2rem);
-  border-radius: var(--border-radius, 8px);
-  margin-bottom: var(--space-md, 2rem);
-  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  background: transparent;
+  padding: var(--space-md) 0;
+  border-radius: 0;
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--hairline, rgba(244,239,230,0.14));
+  box-shadow: none;
 }
 .bio-box h3 {
   margin-top: 0;
-  color: var(--color-primary, #9b2335);
-  font-size: 1.1rem;
+  color: var(--brass, #c6a15b);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 .bio-box blockquote {
-  margin: var(--space-sm, 1rem) 0;
+  margin: var(--space-sm) 0;
   padding: 0;
   border: none;
   font-style: normal;
 }
 .bio-box blockquote p {
-  margin-bottom: var(--space-sm, 1rem);
+  margin-bottom: var(--space-sm);
+  font-size: 16px;
+  color: var(--ivory-muted, #c9c2b4);
 }
-.bio-box blockquote p:last-child {
-  margin-bottom: 0;
-}
+.bio-box blockquote p:last-child { margin-bottom: 0; }
 .copy-btn {
-  background: var(--color-secondary, #2c3e50);
-  color: #fff;
-  border: none;
-  padding: 0.5rem 1rem;
-  border-radius: var(--border-radius, 8px);
+  background: transparent;
+  color: var(--ivory, #f4efe6);
+  border: 1px solid var(--hairline-strong, rgba(244,239,230,0.28));
+  padding: 0.55rem 1rem;
+  border-radius: 2px;
   cursor: pointer;
   font-size: 14px;
+  min-height: 44px;
 }
 .copy-btn:hover {
-  background: var(--color-primary, #9b2335);
+  border-color: var(--brass, #c6a15b);
+  color: var(--brass, #c6a15b);
 }
 .photos-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: var(--space-md, 2rem);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-md);
 }
 .photo-card {
-  background: #fff;
-  border-radius: var(--border-radius, 8px);
+  background: transparent;
+  border-radius: 0;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  box-shadow: none;
+  border: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
 .photo-card img {
   width: 100%;
   aspect-ratio: 3/2;
   object-fit: cover;
 }
-.photo-info {
-  padding: var(--space-md, 2rem);
-}
-.photo-info h4 {
-  margin: 0 0 var(--space-xs, 0.5rem);
-}
+.photo-info { padding: var(--space-md); }
+.photo-info h4 { margin: 0 0 var(--space-xs); color: var(--ivory, #f4efe6); }
 .photo-info p {
-  color: var(--color-text-light, #444);
-  margin-bottom: var(--space-sm, 1rem);
+  color: var(--ivory-muted, #c9c2b4);
+  margin-bottom: var(--space-sm);
   font-size: 14px;
 }
-.topics-list {
-  display: grid;
-  gap: var(--space-md, 2rem);
-}
+.topics-list { display: grid; gap: var(--space-md); }
 .topic-item {
-  background: #fff;
-  padding: var(--space-md, 2rem);
-  border-radius: var(--border-radius, 8px);
-  border-left: 4px solid var(--color-primary, #9b2335);
+  background: transparent;
+  padding: var(--space-md) 0;
+  border-radius: 0;
+  border-left: none;
+  border-top: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
-.topic-item h3 {
-  margin-top: 0;
-  font-size: 1.25rem;
-}
+.topic-item h3 { margin-top: 0; font-size: 1.35rem; color: var(--ivory, #f4efe6); }
 .topic-item p {
-  color: var(--color-text-light, #444);
-  margin-bottom: var(--space-sm, 1rem);
+  color: var(--ivory-muted, #c9c2b4);
+  margin-bottom: var(--space-sm);
   font-size: 14px;
 }
 .topic-tag {
-  background: var(--color-bg-alt, #f8f9fa);
-  padding: 0.25rem 0.75rem;
-  border-radius: 20px;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
   font-size: 14px;
-  color: var(--color-text-muted, #555);
+  color: var(--brass, #c6a15b);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 .links-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: var(--space-sm, 1rem);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-sm);
 }
 .link-item {
-  padding: var(--space-sm, 1rem);
-  background: #fff;
-  border-radius: var(--border-radius, 8px);
+  padding: var(--space-sm) 0;
+  background: transparent;
+  border-bottom: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
 .link-item strong {
   display: block;
   font-size: 14px;
-  color: var(--color-text-muted, #555);
+  color: var(--ivory-dim, #9e9688);
   text-transform: uppercase;
+  letter-spacing: 0.08em;
   margin-bottom: 0.25rem;
 }
-.link-item a {
-  font-size: 14px;
-}
+.link-item a { font-size: 14px; }
 .photos-section > .container > p,
-.topics-section > .container > p {
-  font-size: 14px;
-}
-.bio-box blockquote p {
-  font-size: 16px;
-}
+.topics-section > .container > p { font-size: 14px; color: var(--ivory-muted, #c9c2b4); }
 .contact-cta {
-  background: var(--color-bg-dark, #1a1a2e) !important;
-  color: #fff;
-  text-align: center;
+  background: var(--ink-elevated, #141210) !important;
+  color: var(--ivory, #f4efe6);
+  text-align: left;
+  padding: var(--space-xl) 0;
+  border-top: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
-.contact-cta h2 {
-  color: #fff;
-}
+.contact-cta h2 { color: var(--ivory, #f4efe6); }
 .contact-cta p {
-  color: rgba(255,255,255,0.8);
-  margin-bottom: var(--space-md, 2rem);
+  color: var(--ivory-muted, #c9c2b4);
+  margin-bottom: var(--space-md);
+  max-width: 36rem;
 }
 </style>
 

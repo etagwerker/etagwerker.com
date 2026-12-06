@@ -46,57 +46,37 @@ description: "Podcast and interview appearances by Ernesto Tagwerker on software
 </section>
 
 <style>
-.page-header {
-  background: var(--color-bg-dark, #1a1a2e);
-  color: #fff;
-  padding: calc(80px + var(--space-lg, 4rem)) 0 var(--space-lg, 4rem);
-  text-align: center;
-}
-.page-header h1 {
-  color: #fff;
-  margin-bottom: var(--space-sm, 1rem);
-}
-.page-header .lead {
-  max-width: 600px;
-  margin: 0 auto;
-  color: rgba(255,255,255,0.8);
-}
-.podcasts-list {
-  padding: var(--space-xl, 6rem) 0;
-}
-.year-section {
-  margin-bottom: var(--space-lg, 4rem);
-}
+.podcasts-list { padding: var(--space-xl) 0; }
+.year-section { margin-bottom: var(--space-lg); }
 .year-heading {
-  font-size: 1.5rem;
-  color: var(--color-primary, #9b2335);
-  border-bottom: 2px solid var(--color-border, #e0e0e0);
-  padding-bottom: var(--space-sm, 1rem);
-  margin-bottom: var(--space-md, 2rem);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass, #c6a15b);
+  border-bottom: 1px solid var(--hairline, rgba(244,239,230,0.14));
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
 }
 .podcast-item {
-  background: var(--color-bg-alt, #f8f9fa);
-  padding: var(--space-md, 2rem);
-  border-radius: var(--border-radius, 8px);
-  margin-bottom: var(--space-md, 2rem);
+  background: transparent;
+  padding: var(--space-md) 0;
+  border-radius: 0;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
-.podcast-item h3 {
-  margin: 0 0 var(--space-xs, 0.5rem);
-}
-.podcast-item h3 a {
-  color: var(--color-secondary, #2c3e50);
-}
-.podcast-item h3 a:hover {
-  color: var(--color-primary, #9b2335);
-}
+.podcast-item h3 { margin: 0 0 var(--space-xs); }
+.podcast-item h3 a { color: var(--ivory, #f4efe6); text-decoration: none; }
+.podcast-item h3 a:hover { color: var(--brass, #c6a15b); }
 .podcast-meta {
-  color: var(--color-primary, #9b2335);
+  color: var(--brass, #c6a15b);
   font-size: 0.9rem;
-  margin-bottom: var(--space-sm, 1rem);
+  margin-bottom: var(--space-sm);
 }
 .podcast-description {
-  color: var(--color-text-light, #666);
-  margin-bottom: var(--space-sm, 1rem);
+  color: var(--ivory-muted, #c9c2b4);
+  margin-bottom: var(--space-sm);
 }
 .podcast-link {
   font-weight: 700;
@@ -107,16 +87,14 @@ description: "Podcast and interview appearances by Ernesto Tagwerker on software
   padding: 0.5rem 0;
 }
 .podcast-cta {
-  background: var(--color-bg-alt, #f8f9fa);
-  padding: var(--space-xl, 6rem) 0;
-  text-align: center;
+  background: var(--ink-elevated, #141210);
+  padding: var(--space-xl) 0;
+  border-top: 1px solid var(--hairline, rgba(244,239,230,0.14));
 }
-.podcast-cta h2 {
-  margin-bottom: var(--space-sm, 1rem);
-}
+.podcast-cta h2 { margin-bottom: var(--space-sm); }
 .podcast-cta p {
-  max-width: 600px;
-  margin: 0 auto var(--space-md, 2rem);
-  color: var(--color-text-light, #666);
+  max-width: 36rem;
+  margin: 0 0 var(--space-md);
+  color: var(--ivory-muted, #c9c2b4);
 }
 </style>
