@@ -7,17 +7,32 @@ description: "Ernesto Tagwerker is a keynote speaker, Ruby on Rails expert, and 
 
 <!-- Hero Section -->
 <section class="hero" id="hero">
-  <div class="hero-content">
-    <h1 class="hero-title">Ernesto Tagwerker</h1>
-    <p class="hero-subtitle">Keynote Speaker &amp; Technical Debt Expert</p>
-    <p class="hero-tagline">Helping engineering teams escape the tar pit through practical strategies for managing technical debt, AI-assisted development, and sustainable code quality.</p>
-    <div class="hero-cta">
-      <a href="#contact" class="btn btn-primary">Book Ernesto to Speak</a>
-      <a href="#podcasts" class="btn btn-secondary">Invite Me on Your Podcast</a>
-    </div>
+  <div class="hero-media" aria-hidden="false">
+    <img
+      src="/assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg"
+      srcset="/assets/images/speaking/ernesto-ombulabs-meetup-640.jpg 640w,
+              /assets/images/speaking/ernesto-ombulabs-meetup-960.jpg 960w,
+              /assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg 1280w,
+              /assets/images/speaking/ernesto-ombulabs-meetup-1920.jpg 1920w,
+              /assets/images/speaking/ernesto-ombulabs-meetup-2560.jpg 2560w"
+      sizes="100vw"
+      width="1280"
+      height="847"
+      alt="Ernesto Tagwerker presenting about OmbuLabs.AI at a meetup"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async">
   </div>
-  <div class="hero-image">
-    <img src="/assets/images/speaking/ernesto-speaking-hero.jpg" alt="Ernesto Tagwerker speaking at a conference, presenting about strong opinions in software development" loading="eager">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1 class="hero-title">Ernesto Tagwerker</h1>
+      <p class="hero-subtitle">Keynote Speaker &amp; Technical Debt Expert</p>
+      <p class="hero-tagline">Helping engineering teams escape the tar pit through practical strategies for managing technical debt, AI-assisted development, and sustainable code quality.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Book Ernesto to Speak</a>
+        <a href="#podcasts" class="btn btn-secondary">Invite Me on Your Podcast</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -48,13 +63,10 @@ description: "Ernesto Tagwerker is a keynote speaker, Ruby on Rails expert, and 
   </div>
 </section>
 
-<!-- About Section with Image -->
+<!-- About Section -->
 <section class="about-speaker" id="bio">
   <div class="container">
-    <div class="about-grid">
-      <div class="about-image">
-        <img src="/assets/images/speaking/ernesto-ombulabs-meetup.jpg" alt="Ernesto Tagwerker presenting about OmbuLabs.AI and custom AI solutions" loading="lazy">
-      </div>
+    <div class="about-grid about-grid-text">
       <div class="about-content">
         <h2>Founder, Open Source Maintainer &amp; Speaker</h2>
         <p>Ernesto is the Founder &amp; CTO of <a href="https://www.ombulabs.ai" target="_blank" rel="noopener">OmbuLabs.ai</a>, building custom AI solutions, and <a href="https://www.fastruby.io" target="_blank" rel="noopener">FastRuby.io</a>, the Rails upgrade experts ("Ruby Maintenance, Done Right").</p>
@@ -195,24 +207,31 @@ description: "Ernesto Tagwerker is a keynote speaker, Ruby on Rails expert, and 
   </div>
 </section>
 
-<!-- Testimonials (Placeholder) -->
+<!-- Testimonials -->
 <section class="testimonials" id="testimonials">
   <div class="container">
     <h2>What Audiences Are Saying</h2>
     <div class="testimonials-grid">
       {% for testimonial in site.data.testimonials %}
-      <div class="testimonial-card {% if testimonial.placeholder %}placeholder{% endif %}">
+      <div class="testimonial-card">
         <blockquote>
           <p>"{{ testimonial.quote }}"</p>
         </blockquote>
         <div class="testimonial-author">
           <strong>{{ testimonial.author }}</strong>
-          <span>{{ testimonial.title }}</span>
+          {% if testimonial.handle %}
+          <span>
+            {% if testimonial.url %}
+            <a href="{{ testimonial.url }}" target="_blank" rel="noopener">{{ testimonial.handle }}</a>
+            {% else %}
+            {{ testimonial.handle }}
+            {% endif %}
+          </span>
+          {% endif %}
         </div>
       </div>
       {% endfor %}
     </div>
-    <p class="placeholder-note"><em>Testimonials coming soon. If you've seen Ernesto speak and would like to share your experience, <a href="#contact">get in touch</a>.</em></p>
   </div>
 </section>
 

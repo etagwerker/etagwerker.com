@@ -4,7 +4,7 @@
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
 
   <!-- Enable responsiveness on mobile devices-->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>
     {% if page.title == "Home" %}
@@ -58,14 +58,14 @@
     <meta property="og:description" content="{{ site.meta_description }}">
   {% endif %}
   {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
-    <meta property="og:image" content="{{ site.url }}/assets/images/speaking/ernesto-concert-hall-stage.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="800">
-    <meta property="og:image:alt" content="Ernesto Tagwerker speaking at a conference">
+    <meta property="og:image" content="{{ site.url }}/assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="847">
+    <meta property="og:image:alt" content="Ernesto Tagwerker speaking at a meetup">
   {% endif %}
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="{% if page.layout == 'speaker' or page.layout == 'speaker-page' %}summary_large_image{% else %}summary{% endif %}">
+  <meta name="twitter:card" content="{% if page.layout == 'speaker' or page.layout == 'speaker-page' or page.layout == 'post' %}summary_large_image{% else %}summary{% endif %}">
   <meta name="twitter:site" content="{{ site.author }}">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.name }}{% endif %}">
   {% if page.description %}
@@ -74,8 +74,8 @@
     <meta name="twitter:description" content="{{ site.meta_description }}">
   {% endif %}
   {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
-    <meta name="twitter:image" content="{{ site.url }}/assets/images/speaking/ernesto-concert-hall-stage.jpg">
-    <meta name="twitter:image:alt" content="Ernesto Tagwerker speaking at a conference">
+    <meta name="twitter:image" content="{{ site.url }}/assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg">
+    <meta name="twitter:image:alt" content="Ernesto Tagwerker speaking at a meetup">
   {% endif %}
 
   <!-- JSON-LD Person Schema (for speaker pages) -->
@@ -86,7 +86,7 @@
     "@type": "Person",
     "name": "Ernesto Tagwerker",
     "url": "https://etagwerker.com",
-    "image": "https://etagwerker.com/assets/images/speaking/ernesto-speaking-hero.jpg",
+    "image": "https://etagwerker.com/assets/images/speaking/ernesto-ombulabs-meetup-1280.jpg",
     "jobTitle": "Founder & CTO",
     "worksFor": [
       {
@@ -127,8 +127,9 @@
 
   <!-- CSS (inlined to eliminate render-blocking requests) -->
   <style>
-  {% if page.layout == 'speaker' or page.layout == 'speaker-page' %}
+  {% if page.layout == 'speaker' or page.layout == 'speaker-page' or page.layout == 'post' %}
   {% include css/speaker.css %}
+  {% include css/syntax.css %}
   {% else %}
   {% include css/poole.css %}
   {% include css/syntax.css %}
