@@ -1,24 +1,42 @@
-# Testimonials from event organizers and attendees
-# PLACEHOLDER: Ernesto needs to collect real testimonials from:
-# - Conference organizers
-# - Event attendees
-# - Podcast hosts
-# - Workshop participants
+# Testimonials from conference attendees, organizers, and peers
+# Lead with the first four
 
-- quote: "[Placeholder] Ernesto's talk was incredibly insightful and immediately actionable. Our attendees loved his practical approach to tackling technical debt."
-  author: "[Event Organizer Name]"
-  title: "[Conference Name] Organizer"
-  event: "[Conference Name Year]"
-  placeholder: true
+- quote: "Escaping the tar pit by @etagwerker is a great deck filled with several tools for helping fight technical debt."
+  author: "John Nunemaker"
+  handle: "@jnunemaker"
+  url: "https://x.com/jnunemaker/status/1231668361752465408"
 
-- quote: "[Placeholder] The workshop was hands-on and practical. I walked away with a clear roadmap for upgrading our Rails application."
-  author: "[Workshop Attendee Name]"
-  title: "[Job Title] at [Company]"
-  event: "[Workshop Name Year]"
-  placeholder: true
+- quote: "Tar pits ensnare the best of us. I feel better equipped to escape them thanks to @etagwerker's excellent #RubyConf talk."
+  author: "Kaleb Lape"
+  handle: "@pingortle"
+  url: "https://x.com/pingortle/status/1196905146841751553"
 
-- quote: "[Placeholder] Ernesto brought a unique perspective to our podcast. His deep expertise in code quality and technical debt resonated with our audience."
-  author: "[Podcast Host Name]"
-  title: "Host, [Podcast Name]"
-  event: null
-  placeholder: true
+- quote: "This was such a great talk - thanks so much for the really helpful resources @etagwerker!"
+  author: "Carmen Chung"
+  handle: "@carmenintech"
+  url: "https://x.com/carmenintech/status/1230369299446951941"
+
+- quote: "As someone who has read and referenced @FastRubyIO content extensively (particularly for Rails upgrades) I was super excited to talk with @etagwerker about productized services. But one surprise takeaway for me was learning about the importance of sales calls."
+  author: "Jeremy Smith"
+  handle: "@jeremysmithco"
+  url: "https://x.com/jeremysmithco/status/1664633604721324032"
+
+- quote: "The talk \"Escaping The Tar Pit\" by @etagwerker gives us a step-by-step way to start improving the Code Quality of a Ruby on Rails application."
+  author: "HexDevs"
+  handle: "@HexDevs"
+  url: "https://x.com/HexDevs/status/1458894472746463255"
+
+- quote: "Shoutout to @etagwerker for maintaining next_rails to make this super easy."
+  author: "GoRails"
+  handle: "@GoRails"
+  url: "https://x.com/GoRails/status/1325804766975373314"
+
+- quote: "We all benefit from open source projects. Why not contribute?! Great talk by @etagwerker on how to contribute and why. #seruby"
+  author: "Keri Spencer"
+  handle: "@keriSpencer_"
+  url: "https://x.com/keriSpencer_/status/916027086229446657"
+
+- quote: "wow, @etagwerker's talk is really speaking to my soul"
+  author: "jamey alea"
+  handle: "@jameybash"
+  url: "https://x.com/jameybash/status/1230321194412306432"
